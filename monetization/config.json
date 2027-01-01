@@ -1,0 +1,72 @@
+{
+  "repo": "my-intro-",
+  "owner": "Ub-Codes-1cr",
+  "version": "2.0.0",
+  "positioning": "Write a single paid-grade positioning line for `my-intro-` that names the buyer, the exact outcome, and why the mixed implementation beats a generic alternative; put it in the README hero and the Freebuff landing page above the fold.",
+  "stack": "mixed",
+  "tags": [
+    "portfolio"
+  ],
+  "site_url": "https://my-intro-.pages.dev",
+  "demo_url": "https://my-intro-.pages.dev/demo.html",
+  "worker_url": "https://api.my-intro-.workers.dev",
+  "support_email": "ubada.devops@gmail.com",
+  "plans": {
+    "free": {
+      "price_monthly_usd": 0,
+      "limits": {
+        "exports_per_day": 1,
+        "presets": 3,
+        "seats": 1,
+        "sync": false
+      },
+      "features": [
+        "Core local workflow",
+        "Manual backup",
+        "Community support"
+      ]
+    },
+    "pro": {
+      "price_monthly_usd": 19,
+      "price_yearly_usd": 149,
+      "trial_days": 7,
+      "limits": {
+        "exports_per_day": -1,
+        "presets": -1,
+        "seats": 1,
+        "sync": true
+      },
+      "features": [
+        "Custom domain and white-label polish",
+        "Built-in lead capture with CSV export",
+        "Priority portfolio review and setup call"
+      ]
+    },
+    "team": {
+      "price_monthly_usd": 49,
+      "limits": {
+        "exports_per_day": -1,
+        "presets": -1,
+        "seats": 10,
+        "sync": true
+      },
+      "features": [
+        "Custom domain and white-label polish",
+        "Built-in lead capture with CSV export",
+        "Priority portfolio review and setup call",
+        "Shared workspace and seats",
+        "Audit log and export",
+        "Onboarding call"
+      ]
+    }
+  },
+  "checkout": {
+    "pro_monthly": "https://api.my-intro-.workers.dev/api/checkout?plan=pro_monthly",
+    "pro_yearly": "https://api.my-intro-.workers.dev/api/checkout?plan=pro_yearly",
+    "team": "https://api.my-intro-.workers.dev/api/checkout?plan=team"
+  },
+  "license": {
+    "prefix": "MYIN-",
+    "offline_grace_days": 7
+  }
+}
