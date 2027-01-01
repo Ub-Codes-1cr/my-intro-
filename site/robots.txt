@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://my-intro-.pages.dev/sitemap.xml

@@ -1,5 +1,17 @@
 # my-intro-
 
+Write a single paid-grade positioning line for `my-intro-` that names the buyer, the exact outcome, and why the mixed implementation beats a generic alternative; put it in the README hero and the Freebuff landing page above the fold.
+
+**Get started:** [Quickstart](docs/quickstart.md) | [Pricing](site/pricing.html) | [Live site](https://my-intro-.pages.dev) | [Support](mailto:ubada.devops@gmail.com)
+
+| Plan | Price | What you get |
+|---|---|---|
+| Free (Core) | $0 | Core my-intro- workflow, self-host/local use, community support |
+| Pro ($19/mo or $149/yr) | $19/mo or $149/yr | Exports, sync, premium templates, priority support (48h SLA) |
+| Team ($49/mo) | $49/mo | Shared setup, team seats, audit/export, onboarding |
+
+<!-- UB-KIT-2027 -->
+
 <!-- UB-MONEY-PLAN-2027 -->
 ## 25 Money-Making Improvements (2027)
 
